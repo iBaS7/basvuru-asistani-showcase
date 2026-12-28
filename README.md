@@ -6,7 +6,7 @@
 
 <p align="center">
 <a href="https://basvuru-asistani.vercel.app"><b>Uygulamayı açın / Open the app</b></a> &nbsp;·&nbsp;
-<a href="https://www.youtube.com/shorts/RJmMHeeJy4Q"><b>15 saniyelik Short</b></a> &nbsp;·&nbsp;
+<a href="https://www.youtube.com/shorts/w60VILgUpdQ"><b>15 saniyelik Short</b></a> &nbsp;·&nbsp;
 <a href="https://youtu.be/cMPHan1q2uI"><b>Kısa video</b></a> (1:23) &nbsp;·&nbsp;
 <a href="#english">English</a>
 </p>
